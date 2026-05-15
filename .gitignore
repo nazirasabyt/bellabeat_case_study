@@ -1,0 +1,33 @@
+# Scratch / working files
+practice.sql
+
+# Raw data (not redistributing the Fitbit CSVs)
+data/
+.data
+data
+
+# DuckDB local database (regenerable from SQL)
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Python (in case of notebooks/scripts)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Env / secrets
+.env
+.env.local
+*.key
+*.pem
+secrets/
+credentials.json
