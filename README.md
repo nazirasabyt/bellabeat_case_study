@@ -6,7 +6,7 @@ This is me learning, not a polished consulting deck — I made mistakes, fixed t
 
 ## Dashboard
 
-![Bellabeat Dashboard](tableau/Dashboard.png)
+![Bellabeat Dashboard](tableau/visuals/Dashboard.png)
 
 ## What I did
 
@@ -44,7 +44,7 @@ Two folders of Fitbit data covering March–May 2016, about 33 users. I focused 
 The takeaway for Bellabeat: stop pushing "more steps = better." Sell sleep recovery to the high-activity users who are clearly under-rested.
 
 
-I was too excited to try tools that ended up completing whole flow in few hours , but If i have more time will come back to explore and practive more
+I was too excited to try the tools that ended up completing whole flow in few hours , but If i have more time will come back to explore and practive more
 
 ## Files
 
